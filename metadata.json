@@ -1,0 +1,6 @@
+{
+  "name": "ExpressVoice AI",
+  "description": "Transform text into cinema-grade documentary narration and expressive speech with deep emotional nuance using Google Gemini 3.8 TTS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
